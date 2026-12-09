@@ -17,3 +17,5 @@ Excel project for Human Resources data analysis including employee performance, 
 
 ## 📁 Files
 - `موارد بشرية _ DashBoard.xlsx` — the Excel workbook with the data and dashboards
+--------------------------------------------------------------------------------------------------------
+*Built while following a YouTube tutorial, as part of my Excel learning.*
